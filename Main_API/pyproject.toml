@@ -1,0 +1,25 @@
+[project]
+name = "main-api"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "BICE",email = "petr.patafeev@mail.ru"}
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi (>=0.135.1,<0.136.0)",
+    "uvicorn (>=0.41.0,<0.42.0)",
+    "pydantic (>=2.12.5,<3.0.0)",
+    "sqlalchemy[asyncio] (>=2.0.48,<3.0.0)",
+    "asyncio (>=4.0.0,<5.0.0)"
+]
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.0.2,<10.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
